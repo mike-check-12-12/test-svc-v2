@@ -1,0 +1,8 @@
+apiVersion: port.io/v1
+kind: Component
+metadata:
+  name: test-svc-v2
+spec:
+  type: service
+  lifecycle: development
+  owner: payments
